@@ -49,6 +49,10 @@ Teardown makes a map of a subject. Three `teardown-*` skills (lookup, apply, aud
 - **[teardown-audit](skills/learning/teardown-audit/SKILL.md)**: "How does my whole project measure up?" It checks every part of the map against your project and writes a strategy in the shape of Richard Rumelt's *Good Strategy Bad Strategy*: a diagnosis of the one challenge that matters most, a guiding policy, and a few actions that support each other.
 - **[teardown-upload](skills/learning/teardown-upload/SKILL.md)**: "Share my teardown." Offers a finished map to [Teardown Atlas](https://teardownatlas.com). It checks the map, leaves out raw page copies and details of your own project, asks before anything goes public, then opens a pull request on the public [teardowns](https://github.com/iqrow/teardowns) repository. The owner reviews it before it reaches the site. Needs the GitHub CLI (`gh`).
 
+### Writing
+
+- **[technical-writing](skills/writing/technical-writing/SKILL.md)** helps you draft technical docs and explanations or give existing prose a final clarity pass. Use it when a code change calls for a README update, too.
+
 ## License
 
 [MIT](LICENSE)
